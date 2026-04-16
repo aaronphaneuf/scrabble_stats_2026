@@ -1,0 +1,607 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #1f2937;
+  background: #f7f8fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f8fa;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- NAV ---------- */
+
+.app-nav {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ---------- BRAND WITH TILE ---------- */
+
+.brand-with-tile {
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+}
+
+.brand-with-tile .scrabble-tile--sm {
+  width: 34px;
+  height: 34px;
+  transform: none;
+}
+
+.brand-with-tile .scrabble-letter {
+  font-size: 1.2rem;
+}
+
+.brand-with-tile .scrabble-score {
+  font-size: 0.5rem;
+  right: 3px;
+  bottom: 2px;
+}
+
+.brand-text {
+  font-weight: 700;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+/* ---------- LAYOUT ---------- */
+
+.page-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+.winner-badge {
+  background: #dbeafe;
+  color: #1d4ed8;
+  margin-left: 0.5rem;
+}
+
+.page-header {
+  margin-bottom: 1.5rem;
+}
+
+.page-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+}
+
+.player-name {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.player-name-text {
+  margin: 0;
+}
+
+/* ---------- CARDS ---------- */
+
+.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.card-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.card-link {
+  display: block;
+}
+
+.filter-card {
+  margin-bottom: 1rem;
+}
+
+.notice-card {
+  border: 1px solid #bbf7d0;
+  background: #f0fdf4;
+}
+
+/* ---------- STATS ---------- */
+
+.stats-grid,
+.score-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.stats-grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.stat-card,
+.score-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.stat-label,
+.score-player {
+  margin: 0 0 0.5rem;
+  color: #6b7280;
+}
+
+.stat-value,
+.score-total {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.winner-preview {
+  margin-top: 1rem;
+}
+
+/* ---------- FORMS ---------- */
+
+.form-layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: #111827;
+  color: white;
+  border: none;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.top-actions {
+  margin-top: 1rem;
+}
+
+.draft-status {
+  margin: 0.75rem 0 0;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* ---------- BUTTONS ---------- */
+
+.secondary-button,
+.secondary-link-button,
+.danger-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.secondary-button,
+.secondary-link-button {
+  background: #f3f4f6;
+  color: #111827;
+  border: 1px solid #d1d5db;
+}
+
+.danger-button {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.secondary-link {
+  font-size: 0.9rem;
+  color: #6b7280;
+  text-decoration: none;
+}
+
+.secondary-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- CHECKBOX ---------- */
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.checkbox-row input {
+  width: auto;
+}
+
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+}
+
+/* ---------- TABLE ---------- */
+
+.plays-table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.plays-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+}
+
+.plays-table th,
+.plays-table td {
+  text-align: left;
+  padding: 0.75rem 0.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+.table-input {
+  width: 100%;
+  min-width: 0;
+}
+
+/* ---------- MOBILE PLAY CARDS ---------- */
+
+.play-card-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.play-entry-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 1rem;
+  background: #fafafa;
+  overflow: hidden;
+}
+
+.play-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ---------- BADGES ---------- */
+
+.badge {
+  display: inline-block;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.badge.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.badge.neutral {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.badge.muted {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+/* ---------- STATES ---------- */
+
+.loading-state,
+.success-text,
+.error-text {
+  padding: 1rem 0;
+}
+
+.success-text {
+  color: #166534;
+}
+
+.error-text {
+  color: #b91c1c;
+}
+
+.empty-state,
+.helper-text {
+  color: #6b7280;
+}
+
+/* ---------- LISTS ---------- */
+
+.plays-list {
+  display: grid;
+  gap: 0.5rem;
+  padding-left: 1rem;
+}
+
+/* ---------- CHARTS ---------- */
+
+.chart-wrap {
+  position: relative;
+  width: 100%;
+  height: 280px;
+}
+
+.chart-wrap--scrollable {
+  min-width: 100%;
+}
+
+.chart-scroll-outer {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.chart-scroll-inner {
+  min-width: 100%;
+}
+
+/* ---------- WORD CLOUD ---------- */
+
+.word-cloud-wrap {
+  width: 100%;
+  height: 320px;
+}
+
+.wordcloud-link {
+  margin-top: 0.5rem;
+  text-align: right;
+}
+
+.full-wordcloud-view {
+  width: 100%;
+}
+
+.full-wordcloud-header {
+  margin-bottom: 1rem;
+}
+
+.full-wordcloud-page {
+  width: 100%;
+}
+
+.full-wordcloud-shell {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 0.75rem;
+}
+
+.word-cloud-scroll-outer {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.word-cloud-scroll-inner {
+  width: 1200px;
+  max-width: none;
+}
+
+.word-cloud-wrap-full {
+  width: 1200px;
+  height: 78vh;
+  min-height: 620px;
+}
+
+/* ---------- RESPONSIVE HELPERS ---------- */
+
+.desktop-only {
+  display: block;
+}
+
+.mobile-only {
+  display: none;
+}
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 768px) {
+  .nav-inner,
+  .page-header-row,
+  .section-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .desktop-only {
+    display: none !important;
+  }
+
+  .mobile-only {
+    display: block !important;
+  }
+
+  .page-container {
+    padding: 1rem 0.85rem 2rem;
+    overflow-x: hidden;
+  }
+
+  .card,
+  .stat-card,
+  .score-card,
+  .play-entry-card {
+    padding: 0.9rem, 0.9rem, 2.4rem;
+  }
+
+  .checkbox-grid,
+  .stats-grid,
+  .score-grid,
+  .stats-grid--two {
+    grid-template-columns: 1fr;
+    padding-bottom: 1.25rem;
+  }
+
+  .plays-list {
+    padding-left: 0;
+    list-style: none;
+  }
+
+  .secondary-button,
+  .secondary-link-button,
+  .danger-button,
+  button {
+    width: 100%;
+  }
+
+  .play-card-header .danger-button {
+    width: auto;
+  }
+
+  .chart-wrap {
+    height: 190px;
+  }
+
+  .word-cloud-wrap {
+    height: 260px;
+  }
+
+  .word-cloud-scroll-inner {
+    width: 1400px;
+  }
+
+  .word-cloud-wrap-full {
+    width: 1400px;
+    height: 75vh;
+    min-height: 560px;
+  }
+
+  .full-wordcloud-page {
+  width: 100%;
+}
+
+.full-wordcloud-shell {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .full-wordcloud-shell {
+    padding: 0.5rem;
+  }
+}
+
+.full-player-wordcloud {
+  width: 100%;
+  min-height: 75vh;
+  height: 75vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.word-cloud-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.word-cloud-wrap.full-mode {
+  min-width: 1100px;
+  height: 75vh;
+  min-height: 700px;
+}
+
+@media (min-width: 900px) {
+  .word-cloud-wrap.full-mode {
+    min-width: 0;
+  }
+}
+
+.wordcloud-page-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.full-player-wordcloud {
+  width: 100%;
+  min-height: 75vh;
+  height: 75vh;
+  min-width: 1100px;
+  position: relative;
+}
+
+/* Desktop: don't force oversized width */
+@media (min-width: 900px) {
+  .full-player-wordcloud {
+    min-width: 0;
+  }
+}
+}
+
+
