@@ -6,6 +6,8 @@ A web app for tracking Scrabble games, players, and stats.
 -   Frontend: Vue (Vite)
 -   Runs via Docker Compose
 
+![App Screenshot](dashboard.png)
+
 ------------------------------------------------------------------------
 
 ## Getting Started
